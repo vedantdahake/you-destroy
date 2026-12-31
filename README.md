@@ -19,6 +19,17 @@ This is not just about writing code. It's about building something together.
 - HTML
 - JavaScript
 
+## 🙌 Credits & Acknowledgements
+
+- **Original Game Idea / Inspiration:** [@SanilLifestyleOfficial](https://www.youtube.com/@SanilLifestyleOfficial)
+- **Project Development & Implementation:** Vedant Dahake
+
+Special thanks to @SanilLifestyleOfficial for the original idea and inspiration behind this project.
+
+You Destroy is being developed as an open-source community project, and everyone is welcome to contribute and help bring this idea to life.
+
+All contributors deserve recognition for their work! ❤️
+
 ## 🎮 How to Run
 
 1. Clone this repository:
